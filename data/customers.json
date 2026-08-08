@@ -1,0 +1,56 @@
+[
+  {
+    "id": "CUST001",
+    "name": "Rahul Sharma",
+    "email": "rahul.sharma@email.com",
+    "phone": "+91-98765-43210",
+    "preferred_origin": "Mumbai",
+    "seat_preference": "window",
+    "created_at": "2026-01-15"
+  },
+  {
+    "id": "CUST002",
+    "name": "Priya Patel",
+    "email": "priya.patel@email.com",
+    "phone": "+91-87654-32109",
+    "preferred_origin": "Delhi",
+    "seat_preference": "aisle",
+    "created_at": "2026-03-22"
+  },
+  {
+    "id": "CUST003",
+    "name": "Arjun Nair",
+    "email": "arjun.nair@email.com",
+    "phone": "+91-76543-21098",
+    "preferred_origin": "Chennai",
+    "seat_preference": "window",
+    "created_at": "2026-02-10"
+  },
+  {
+    "id": "CUST004",
+    "name": "Sneha Desai",
+    "email": "sneha.desai@email.com",
+    "phone": "+91-65432-10987",
+    "preferred_origin": "Mumbai",
+    "seat_preference": "any",
+    "created_at": "2026-05-18"
+  },
+  {
+    "id": "CUST005",
+    "name": "Amit Das",
+    "email": "amit.das@email.com",
+    "phone": "+91-54321-09876",
+    "preferred_origin": "Kolkata",
+    "seat_preference": "window",
+    "created_at": "2026-04-05"
+  },
+  {
+    "id": "CUST006",
+    "name": "Kavitha Rao",
+    "email": "kavitha.rao@email.com",
+    "phone": "+91-43210-98765",
+    "preferred_origin": "Bangalore",
+    "seat_preference": "lower berth",
+    "created_at": "2026-06-12"
+  }
+]
